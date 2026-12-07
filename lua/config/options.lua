@@ -11,3 +11,6 @@ vim.opt.guicursor:append({
   "r-cr:hor20-rCursor",
   "c:block-cCursor",
 })
+
+-- Reference line at column 80; purely visual, doesn't wrap or restrict anything
+vim.opt.colorcolumn = "80"
