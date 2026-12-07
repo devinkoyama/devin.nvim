@@ -12,8 +12,8 @@ vim.opt.guicursor:append({
   "c:block-cCursor",
 })
 
--- Reference line at column 100; purely visual, doesn't wrap or restrict anything
-vim.opt.colorcolumn = "100"
+-- Reference line at column 120; purely visual, doesn't wrap or restrict anything
+vim.opt.colorcolumn = "120"
 
 -- Indent with 4 spaces by default
 vim.opt.tabstop = 4
